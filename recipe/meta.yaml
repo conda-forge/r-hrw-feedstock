@@ -3,7 +3,7 @@
 
 package:
   name: r-hrw
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b1ec47bf381a68a6ddd39c2917406a9364d4b1f381a608eba7075b24fe0fadcd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
